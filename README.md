@@ -1,16 +1,24 @@
-# React + Vite
+# MediMinds 🧠
+**AI-Powered Caregiver Support Portal**
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+MediMinds is a specialized health management platform designed to assist caregivers in monitoring elderly patients. It bridges the gap between complex medical data and actionable care.
 
-Currently, two official plugins are available:
+## 🚀 Core Features
+- **AI Prescription OCR:** Scan handwritten or printed prescriptions using **Gemini 3 Flash** to automatically populate medication schedules.
+- **Smart Health Summaries:** Instant AI-generated analysis of BP and Blood Sugar trends to assess patient stability.
+- **Real-Time Med Vault:** A live dashboard for tracking daily medication adherence, powered by **Firebase Firestore**.
+- **Secure Data Isolation:** Multi-user support ensuring caregivers only access their assigned patient profiles.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🛠️ Technical Architecture
+- **Frontend:** React.js + Tailwind CSS + Vite
+- **AI Engine:** Google Gemini 3 Flash API (Generative AI)
+- **Backend/Database:** Firebase Firestore (NoSQL)
+- **Deployment:** Firebase Hosting / Git
 
-## React Compiler
+## 📦 Local Setup
+1. Clone the repository: `git clone https://github.com/sainishanth2006/Medi-Minds.git`
+2. Install dependencies: `npm install`
+3. Create a `.env` file and add your `VITE_GEMINI_API_KEY` and Firebase credentials.
+4. Start the app: `npm run dev`
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
